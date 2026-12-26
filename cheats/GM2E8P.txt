@@ -1,0 +1,11 @@
+GM2E8P
+Super Monkey Ball 2
+Bowling: Access All Special Mode Levels [biolizard89]
+208F7500 41820018
+048F7500 48000018
+E2000001 80008000
+
+Debug Menu (Press Z To Activate) [Jay007]
+28145120 FFEF0010
+005BC473 00000003
+E2000001 80008000

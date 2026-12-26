@@ -1,0 +1,2 @@
+Bypass Modem Detection
+04194F40 4182002C

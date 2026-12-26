@@ -1,0 +1,11 @@
+GSWE64
+Star Wars Rogue Leader
+Infinite Lives
+000962EE 00000009
+
+Invincible
+040972A8 3F800000
+
+Disable Dithering
+043B0C14 00000000
+043B0C18 00000000

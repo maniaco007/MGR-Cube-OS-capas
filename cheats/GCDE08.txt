@@ -1,0 +1,6 @@
+GCDE08
+Resident Evil Code: Veronica X
+Difficulty Mode Select (Press R+Z) [Link Master]
+282BAC20 00000030
+002BC747 0000000B
+E2000001 80008000

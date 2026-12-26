@@ -1,0 +1,14 @@
+GRNE52
+Lost Kingdoms
+Infinite Health
+0218777E 00000063
+
+Always 10 Magic Stones
+001877CF 0000000A
+
+Have Lots Of Cash
+04139804 0000270F
+
+16:9 Widescreen
+042CA804 C22AAAAB
+042CA808 422AAAAB

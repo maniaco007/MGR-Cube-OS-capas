@@ -1,0 +1,77 @@
+Always on 2nd day
+003A2937 00000002
+
+Infinite health for Olimar on all levels
+040FFF88 60000000
+
+All areas open
+043A2800 0000001F
+
+Turn off blur
+0039D737 00000000
+
+Instant kill all bad guys
+04143624 C002008C
+
+End day for 999 red flower Pikmin
+023D6C7E 00030000
+043D6C84 000003E7
+
+End day for 999 yellow flower Pikmin
+023D6C8A 00030000
+043D6C90 000003E7
+
+End day for 999 blue flower Pikmin
+023D6C72 00030000
+043D6C78 000003E7
+
+Change Red Pikmin colour to black
+043D6C9C 00000000
+
+Change Red Pikmin colour to white
+043D6C9C FFFFFFFF
+
+Change Red Pikmin colour to purple
+043D6C9C D200D200
+
+Change Red Pikmin colour to grey
+043D6C9C 80808080
+
+Change Blue Pikmin colour to pink
+043D6C98 FE808000
+
+Change Blue Pikmin colour to purple
+043D6C98 D200D200
+
+Change Blue Pikmin colour to grey
+043D6C98 80808080
+
+Change Blue Pikmin colour to white
+043D6C98 FFFFFFFF
+
+Change Yellow Pikmin colour to pink
+043D6CA0 FE808000
+
+Change Yellow Pikmin colour to grey
+043D6CA0 80808080
+
+Change Yellow Pikmin colour to white
+043D6CA0 FFFFFFFF
+
+Change Yellow Pikmin colour to black
+043D6CA0 00000000
+
+Gfx Debug
+0039D724 00000001
+
+16:9 Widescreen
+0405A2D8 38A003AC
+043ED418 3FE38E39
+
+60Hz
+042A7CF0 00000014
+022A7CF6 000001E0
+022A7CF8 000001E0
+022A7CFC 00000000
+022A7D00 000001E0
+043ED5B0 3F800000

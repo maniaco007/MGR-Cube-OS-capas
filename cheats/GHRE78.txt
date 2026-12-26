@@ -1,0 +1,8 @@
+GHRE78
+Hot Wheels World Race
+Infinite Continues
+040BF890 39200009
+
+Infinite Continues
+0554D8EF 08000000
+040BF890 39200009

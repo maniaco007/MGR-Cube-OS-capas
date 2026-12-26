@@ -1,0 +1,112 @@
+GKNEB2
+Ultimate Muscle
+Infinite KIN Medals
+02296DD6 0000270F
+
+All Toys
+0029814C 001A0001
+002981E5 01220001
+00298317 00350001
+0029834D 00490001
+
+Infinite Health
+0232C99E 00000960
+
+Always Level 3 Special
+0232C9A6 00000960
+
+Always Level 2 Special
+0232C9A6 000005A0
+
+Always Level 1 Special
+0232C9A6 00000300
+
+Story Mode = No Special
+0232C9A6 00000000
+
+Story Mode = King Muscle Unlocked
+04264510 00000001
+
+Story Mode = Ramenman Unlocked
+04264518 00000001
+
+Story Mode = Terryman Unlocked
+04264514 00000001
+
+Story Mode = Buffaloman Unlocked
+0426451C 00000001
+
+Story Mode = Robin Mask Unlocked
+04264520 00000001
+
+Story Mode = Sunshine Unlocked
+04264528 00000001
+
+Story Mode = Brocken Jr. Unlocked
+04264524 00000001
+
+Story Mode = Eskara Unlocked
+04264504 00000001
+
+Story Mode = Warsman Unlocked
+0426452C 00000001
+
+Story Mode = Hanzo Unlocked
+04264508 00000001
+
+Story Mode = The Ninja Unlocked
+04264530 00000001
+
+Story Mode = Bone Cold Unlocked
+0426450C 00000001
+
+Story Mode = Skull Duggery Unlocked
+04264534 00000001
+
+All VS. Characters
+044B2BF0 001FFFFF
+
+VS. Mode (Upper Right Wrestler) = Infinite Health
+0232DB56 00000960
+
+VS. Mode (Upper Right Wrestler) = Always Level 3 Special
+0232DB5E 00000960
+
+VS. Mode (Upper Right Wrestler) = Always Level 2 Special
+0232DB5E 000005A0
+
+VS. Mode (Upper Right Wrestler) = Always Level 1 Special
+0232DB5E 00000300
+
+VS. Mode (Upper Right Wrestler) = No Special
+0232DB5E 00000000
+
+VS. Mode (Lower Left Wrestler) = Infinite Health
+0232D27A 00000960
+
+VS. Mode (Lower Left Wrestler) = Always Level 3 Special
+0432D280 00000960
+
+VS. Mode (Lower Left Wrestler) = Always Level 2 Special
+0432D280 000005A0
+
+VS. Mode (Lower Left Wrestler) = Always Level 1 Special
+0432D280 00000300
+
+VS. Mode (Lower Left Wrestler) = No Special
+0432D280 00000000
+
+VS. Mode (Lower Right Wrestler) = Infinite Health
+0232E432 00000960
+
+VS. Mode (Lower Right Wrestler) = Always Level 3 Special
+0232E43A 00000960
+
+VS. Mode (Lower Right Wrestler) = Always Level 2 Special
+0232E43A 000005A0
+
+VS. Mode (Lower Right Wrestler) = Always Level 1 Special
+0232E43A 00000300
+
+VS. Mode (Lower Right Wrestler) = No Special
+0232E43A 00000000
